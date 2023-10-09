@@ -10,7 +10,7 @@
 
 <p align="justify">PyStarWorldsTurbo is a <code>Python3</code> library that contain <code>Enums</code> and abstract <code>Classes</code> defining the skeleton of a multi-agent platform. None of the classes can be directy instantiated. One must to subclass each of them, as needed, and implement the relevant contextual behaviours in order to have a proper multi-agent platform.</p>
 
-# What PyStarWorldsTurbo provides
+## What PyStarWorldsTurbo provides
 <p align="justify">PyStarWorldsTurbo provides the following:</p>
 
 * An abstract <code>Identifiable</code> class for everything that should have an ID.
