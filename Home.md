@@ -13,17 +13,17 @@
 ## What PyStarWorldsTurbo provides
 <p align="justify">PyStarWorldsTurbo provides the following:</p>
 
-* An abstract <code>Identifiable</code> class for everything that should have an ID.
-* Abstract classes for <code>Identifiable</code> elements and their sub-parts: <code>Body</code>, <code>Actor</code>, <code>Mind</code>, <code>MindCore</code>, <code>Sensor</code>, and <code>Actuator</code>.
-* An abstract <code>Event</code> class.
-* Abstract classes for inputs and outputs for actors: <code>Perception</code> and <code>Action</code> (the latter being a subclass of <code>Event</code>).
-* An abstraction for the appearance of actors, meant to be used in perceptions only: <code>ActorAppearance</code>.
-* An abstraction for messages (a form of <code>Perception</code>) and their content: <code>Message</code>, <code>MessageContentSimpleType</code>, <code>MessageContentType</code>, <code>MessageContentBaseType</code>. The latter is only meant for class checks in <code>isinstance()</code> methods.
-* An <code>ActionOutcome</code> enumeration to express impossible, successful, and failed <code>action</code> attempts, and an <code>ActionResult</code> wrapper for it.
-* An abstract <code>Ambient</code> class for the actors to live and act in, and an <code>Environment</code> wrapper that executes the actors' actions, and feeds back perceptions to them.
-* An abstract <code>ActionExecutor</code> class representing the physics of the <code>Environment</code> for what concerns <code>Action</code> attempts.
-* An abstract <code>ExecutorFactory</code> class that may or may not create and return an <code>ActionExecutor</code> for a certain <code>Action</code> (hence, the <code>PyOptional</code> wrapper for the return value of the <code>get_executor_for(action: Action)</code> method).
-* An abstract <code>LocationAppearance</code> class for the appearance of discrete sub-parts of an <code>Ambient</code>, meant to be used in perceptions only.
-* A pool of custom <code>Exception</code> classes.
+* An abstract <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Identifiable"><code>Identifiable</code></a> class for everything that should have an ID.
+* Abstract classes for <code>Identifiable</code> elements and their sub-parts: <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Body"><code>Body</code></a>, <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actor"><code>Actor</code></a>, <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Mind"><code>Mind</code></a>, <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Mind-Core"><code>MindCore</code></a>, <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Sensors"><code>Sensor</code></a>, and <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actuators"><code>Actuator</code></a>.
+* An abstract <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Events"><code>Event</code></a> class.
+* Abstract classes for inputs and outputs for actors: <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Perceptions"><code>Perception</code></a> and <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actions"><code>Action</code></a> (the latter being a subclass of <code>Event</code>).
+* An abstraction for the appearance of actors, meant to be used in perceptions only: <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actor-appearance"><code>ActorAppearance</code></a>.
+* An abstraction for messages (a form of <code>Perception</code>) and their content: <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Messages"><code>Message</code></a>, <code>MessageContentSimpleType</code>, <code>MessageContentType</code>, <code>MessageContentBaseType</code>. The latter is only meant for class checks in <code>isinstance()</code> methods.
+* An <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Action-results-and-outcomes"><code>ActionOutcome</code></a> enumeration to express impossible, successful, and failed <code>action</code> attempts, and an <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Action-results-and-outcomes"><code>ActionResult</code></a> wrapper for it.
+* An abstract <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Ambient"><code>Ambient</code></a> class for the actors to live and act in, and an <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Environment"><code>Environment</code></a> wrapper that executes the actors' actions, and feeds back perceptions to them.
+* An abstract <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Physics"><code>ActionExecutor</code></a> class representing the physics of the <code>Environment</code> for what concerns <code>Action</code> attempts.
+* An abstract <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Physics"><code>ExecutorFactory</code></a> class that may or may not create and return an <code>ActionExecutor</code> for a certain <code>Action</code> (hence, the <code>PyOptional</code> wrapper for the return value of the <code>get_executor_for(action: Action)</code> method).
+* An abstract <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Location-appearance"><code>LocationAppearance</code></a> class for the appearance of discrete sub-parts of an <code>Ambient</code>, meant to be used in perceptions only.
+* A pool of custom <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Exceptions"><code>Exception</code></a> classes.
 * A utility method to explicitly ignore unwanted inputs.
 
