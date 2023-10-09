@@ -15,4 +15,4 @@
 
 <p align="justify">The <code>Actor</code> coordinates the interactions between the <code>Mind</code>, the various appendices, and the <code>Environment</code>. It does so in a cycle, represented by the abstract <code>cycle()</code> method.</p>
 
-<p align="justify">Additionally, it is always possible to generate the <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actor-appearance"><code>ActorAppearance</code></a> of an <code>Actor</code>, representing how such <code>Actor</code> is perceived by other actors.</p>
+<p align="justify">Additionally, it must always be possible to generate the <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actor-appearance"><code>ActorAppearance</code></a> of an <code>Actor</code>, representing how such <code>Actor</code> is perceived by other actors.</p>
