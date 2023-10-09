@@ -9,7 +9,7 @@
 
 <p align="justify">An <code>Actor</code> contains sub-components that are specialised in providing the above capabilities. In particular:</p>
 
-* A <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Mind"><code>Mind</code></a> providing the revision and decision capabilities.
+* A <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Mind"><code>Mind</code></a> providing the revision and decision capabilities, and overseeing the perceiving and <code>Action</code> attempt capabilities.
 * A set of <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Sensors"><code>Sensor</code></a> appendices providing the perceiving capabilities.
 * A set of <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actuators"><code>Actuator</code></a> appendices providing the <code>Action</code> attempt capabilities.
 
