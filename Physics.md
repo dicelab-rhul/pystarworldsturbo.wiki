@@ -9,8 +9,10 @@
 * Otherwise, the only remaining possibility is that the return value of <code>attempt(self, env: Environment, action: Action) -> ActionResult</code> wraps <code>ActionOutcome.success</code>. Upon collecting it, the post-conditions are checked via the <code>succeeded(self, env: Environment, action: Action) -> bool</code> method. Depending on whether or not the post-conditions are met, an <code>ActionResult</code> wrapping <code>ActionOutcome.success</code> or <code>ActionOutcome.failure</code> is returned.
 
 
-<p align="justify">The following methods are provided as abstract stubs:</p>
+<p align="justify">The following methods are provided as abstract stubs by <code>ActionExecutor</code>:</p>
 
 * <code>is_possible(self, env: Environment, action: Action) -> bool</code>
 * <code>attempt(self, env: Environment, action: Action) -> ActionResult</code>
 * <code>succeeded(self, env: Environment, action: Action) -> bool</code>
+
+<p align="justify">Additionally, the abstract <code>ExecutorFactory</code> class provides an abstract method stub for the static method <code>def get_executor_for(action: Action) -> PyOptional[ActionExecutor]</code> whose implementations should return a <code>PyOptional[ActionExecutor]</code> that is empty if no <code>ActionExecutor</code> for <code>action</code> is available, or wrapping the appropriate <code>ActionExecutor</code> otherwise.</p>
