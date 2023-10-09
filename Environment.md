@@ -1,0 +1,18 @@
+# Environment
+
+<p align="justify"><code>Environment</code> is an abstract class for wrappers of an <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Ambient"><code>Ambient</code></a> where one or more actors/bodies reside. It exposes a series of methods for various default functionalities (such as communication), as well as a number of abstract methods for some more contextual functionalities (such as the generation of one or more perceptions for an <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actor"><code>Actor</code></a>).</p>
+
+<p align="justify">The functionalities that are fully implemented by the <code>Environment</code> class are:</p>
+
+* <code>send_message_to_recipients(self, message: Message, check_sender_identity: bool=True) -> None</code>: given a <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Messages"><code>Message</code></a>, it sends it to its intended recipients. An empty list of receipient IDs will result in a broadcast to all available actors (although the sender will not receive a copy of its own <code>Message</code>).
+* <code>send_perception_to_actor(self, perception: Perception, actor_id: str) -> None</code>: given a <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Perceptions"><code>Perception</code></a> and an <code>Actor</code> ID, it sends the former to the appropriate 
+<a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Sensors"><code>Sensor</code></a> (if any) of the relevant <code>Actor</code>.
+* <code>execute_cycle_actions(self) -> None</code>: for each <code>Actor</code>, attempts its actions (although the <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Physics"><code>Physics</code></a> needs to be defined by the platform).
+* <code>execute_action(self, action: Action) -> None</code>: given an <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actions"><code>Action</code></a>, it attempts it (although the <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Physics"><code>Physics</code></a> needs to be defined by the platform).
+
+
+<p align="justify">The functionalities for which only abstract stubs are given are:</p>
+
+* <code>generate_perception_for_actor(self, actor_id: str, action_type: Type[Action], action_result: ActionResult) -> PyOptional[Perception]</code>: any implementation should, given the <code>Actor</code> ID, the <code>Action</code> type, and the <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Action-results-and-outcomes"><code>ActionResult</code></a> of the attempt, generate a suitable <code>Perception</code> for the <code>Actor</code>. If no such <code>Perception</code> can be generated, an empty <code>PyOptional[Perception]</code> should be returned. Otherwise, a <code>PyOptional[Perception]</code> wrapping the created <code>Perception</code> should be returned.
+* <code>validate_actions(self, actions: list[Action]) -> None</code>: any implementation should, given the actions that a certain <code>Actor</code> is attempting in parallel, validate them, and raise an error if something is incorrect, and/or unacceptable, and/or amiss.
+* <code>get_executor_for(self, action: Action) -> PyOptional[ActionExecutor]</code>: any implementation should, given an <code>Action</code> to attempt, return a <code>PyOptional[ActionExecutor]</code> containing the appropriate <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Physics"><code>ActionExecutor</code></a> for the attempt, or an empty <code>PyOptional[ActionExecutor]</code>, if no such <code>ActionExecutor</code> is available.
