@@ -1,0 +1,16 @@
+# Actor
+
+<p align="justify">An <code>Actor</code> is a <a href="#"><code>Body</code></a> with additional capabilities. Most notably:</p>
+
+* Perceiving (for some definition of <code>Perception</code>).
+* Revising its internal beliefs.
+* Deciding a set of actions to perform next.
+* Attempting a set of actions in parallel in an <code>Environment</code> (possibly the one wrapping the ambient it resides in).
+
+<p align="justify">An <code>Actor</code> contains sub-components that are specialised in providing the above capabilities. In particular:</p>
+
+* A <code>Mind</code>, described <a href="#">here</a>, providing the revision and decision capabilities.
+* A set of <code>Sensor</code> appendices, described <a href="#">here</a>, providing the perceiving capabilities.
+* A set of <code>Actuator</code> appendices, described <a href="#">here</a>, providing the <code>Action</code> attempt capabilities.
+
+<p align="justify">The <code>Actor</code> coordinates the interactions between the <code>Mind</code>, the various appendices, and the <code>Environment</code>. It does so in a cycle, represented by the abstract <code>cycle()</code> method.</p>
