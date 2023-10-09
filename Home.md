@@ -1,6 +1,6 @@
 # The PyStarWorldsTurbo Wiki
 
-<p align="justify">This Wiki is intended to help you familiarise with PyStarWorldsTurbo, a <code>Python3</code> library for multi-agent environments.</p>
+<p align="justify">This Wiki is intended to help you familiarise with PyStarWorldsTurbo, a <code>Python 3.10+</code> library for multi-agent environments.</p>
 
 ## Important information about this Wiki
 
