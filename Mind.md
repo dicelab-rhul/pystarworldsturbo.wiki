@@ -14,5 +14,6 @@
 
 <p align="justify">Please note that:</p>
 
-* Unlike in <code>MindCore</code> objects, <code>decide(self) -> None</code> does not return anything (i.e, it is expected to have side effects, and store the actions in some instance attribute, e.g., <code>self.__next_actions</code>).
+* Unlike in <code>MindCore</code> objects, <code>decide(self) -> None</code> does not return anything (i.e, it is expected to have side effects, and store the actions in some instance attribute, e.g., <code>self.__next_actions</code>). Potentially, it can call the <code>decide(self) -> Iterable[Action]</code> method of a wrapped <code>MindCore</code>.
+* Potentially, the <code>revise(self) -> None</code> method can call the <code>revise(self) -> None</code> method of a wrapped <code>MindCore</code>.
 * <code>execute(self) -> Iterable[Action]</code> should return the actions that vere previously decided by <code>decide(self) -> None</code>, so that the <code>Actor</code> can feed each of them to the appropriate <code>Actuator</code>.
