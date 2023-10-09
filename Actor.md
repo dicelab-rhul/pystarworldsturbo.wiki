@@ -9,10 +9,10 @@
 
 <p align="justify">An <code>Actor</code> contains sub-components that are specialised in providing the above capabilities. In particular:</p>
 
-* A <code>Mind</code>, described <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Mind">here</a>, providing the revision and decision capabilities.
-* A set of <code>Sensor</code> appendices, described <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Sensors">here</a>, providing the perceiving capabilities.
-* A set of <code>Actuator</code> appendices, described <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actuators">here</a>, providing the <code>Action</code> attempt capabilities.
+* A <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Mind"><code>Mind</code></a> providing the revision and decision capabilities.
+* A set of <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Sensors"><code>Sensor</code></a> appendices providing the perceiving capabilities.
+* A set of <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actuators"><code>Actuator</code></a> appendices providing the <code>Action</code> attempt capabilities.
 
 <p align="justify">The <code>Actor</code> coordinates the interactions between the <code>Mind</code>, the various appendices, and the <code>Environment</code>. It does so in a cycle, represented by the abstract <code>cycle()</code> method.</p>
 
-<p align="justify">Additionally, it must always be possible to generate the <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actor-appearance"><code>ActorAppearance</code></a> of an <code>Actor</code>, representing how such <code>Actor</code> is perceived by other actors.</p>
+<p align="justify">Additionally, any implementation of <code>Actor</code> should make it possible to generate an implementation of <a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/Actor-appearance"><code>ActorAppearance</code></a>, representing how such <code>Actor</code> is perceived by other actors.</p>
