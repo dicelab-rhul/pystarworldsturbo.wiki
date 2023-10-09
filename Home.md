@@ -8,7 +8,7 @@
 
 ## What PyStarWorldsTurbo is
 
-<p align="justify">PyStarWorldsTurbo is a <code>Python3</code> library that contain <code>Enums</code> and abstract <code>Classes</code> defining the skeleton of a multi-agent platform. With the exception of <code>ActionResult</code>, none of the classes can be directy instantiated. One must to subclass each of them, as needed, and implement the relevant contextual behaviours in order to have a proper multi-agent platform.</p>
+<p align="justify">PyStarWorldsTurbo is a <code>Python 3.10+</code> library that contain <code>Enums</code> and abstract <code>Classes</code> defining the skeleton of a multi-agent platform. With the exception of <code>ActionResult</code>, none of the classes can be directy instantiated. One must to subclass each of them, as needed, and implement the relevant contextual behaviours in order to have a proper multi-agent platform.</p>
 
 ## What PyStarWorldsTurbo provides
 <p align="justify">PyStarWorldsTurbo provides the following:</p>
