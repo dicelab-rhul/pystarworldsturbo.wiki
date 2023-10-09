@@ -8,7 +8,9 @@
 * The <code>attempt(self, env: Environment, action: Action) -> ActionResult</code> method is called, and its <code>ActionResult</code> return value is collected. If the <code>ActionResult</code> wraps <code>ActionOutcome.failure</code> (i.e., because of an error), it is returned as such.
 * Otherwise, the only remaining possibility is that the return value of <code>attempt(self, env: Environment, action: Action) -> ActionResult</code> wraps <code>ActionOutcome.success</code>. Upon collecting it, the post-conditions are checked via the <code>succeeded(self, env: Environment, action: Action) -> bool</code> method. Depending on whether or not the post-conditions are met, an <code>ActionResult</code> wrapping <code>ActionOutcome.success</code> or <code>ActionOutcome.failure</code> is returned.
 
-<code></code>
 
+<p align="justify">The following methods are provided as abstract stubs:</p>
 
-<a href="https://github.com/dicelab-rhul/pystarworldsturbo/wiki/"><code></code></a>
+* <code>is_possible(self, env: Environment, action: Action) -> bool</code>
+* <code>attempt(self, env: Environment, action: Action) -> ActionResult</code>
+* <code>succeeded(self, env: Environment, action: Action) -> bool</code>
