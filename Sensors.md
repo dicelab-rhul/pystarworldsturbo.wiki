@@ -8,7 +8,7 @@
 
 * <code>subscribe_to_event_type(self, event_type: Type[Perception]) -> None</code>: adds <code>event_type</code> to the whitelist, if not already present.
 * <code>unsubscribe_from_event_type(self, event_type: Type[Perception]) -> None</code>: removes <code>event_type</code> from the whitelist, if present.
-* <code>is_subscribed_to(self, event_type: Type[Any]) -> bool</code>: returns whether or not <code>event_type</code> is in the whitelist.
+* <code>is_subscribed_to(self, event_type: Type[Perception]) -> bool</code>: returns whether or not <code>event_type</code> is in the whitelist.
 * <code>sink(self, perception: Perception) -> None</code>: sinks a <code>Perception</code> for later retrieval.
 * <code>has_perception(self) -> bool</code>: returns whether or not there are any perceptions available for retrieval.
 * <code>source(self) -> PyOptional[Perception]</code>: returns a <code>PyOptional[Perception]</code> that is empty, if there is no <code>Perception</code> available for retrieval, and contains the oldest <code>Perception</code> that was not retrieved yet, otherwise.
