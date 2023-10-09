@@ -16,6 +16,6 @@
 * [[Environment]]
 * [[Ambient]]
 * [[Physics]]
-* [[Exceptions]]
 * [[Action results and outcomes]]
 * [[Location appearance]]
+* [[Exceptions]]
