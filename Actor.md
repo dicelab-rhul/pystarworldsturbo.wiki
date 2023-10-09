@@ -14,3 +14,5 @@
 * A set of <code>Actuator</code> appendices, described <a href="#">here</a>, providing the <code>Action</code> attempt capabilities.
 
 <p align="justify">The <code>Actor</code> coordinates the interactions between the <code>Mind</code>, the various appendices, and the <code>Environment</code>. It does so in a cycle, represented by the abstract <code>cycle()</code> method.</p>
+
+<p align="justify">Additionally, it is always possible to generate the <code>ActorAppearance</code> of an <code>Actor</code>, representing how such <code>Actor</code> is perceived by other actors.</p>
